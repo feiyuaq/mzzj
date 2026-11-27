@@ -22,7 +22,8 @@
 | --- | --- |
 | 软件名称 | 瞄准专家 桌面版（AimPro Desktop） |
 | 版本号 | `v1.0.5` |
-| 文件名 | `瞄准专家-桌面版-v1.0.5.zip` |
+| 原始文件名 | `瞄准专家-桌面版-v1.0.5.zip` |
+| 下载文件名 | [`AimPro-Desktop-v1.0.5.zip`](https://github.com/feiyuaq/mzzj/releases/download/v1.0.5/AimPro-Desktop-v1.0.5.zip) |
 | 文件大小 | `168.73 MB`（`176,922,673` 字节） |
 | 适用系统 | Windows 10 / 11（64 位） |
 | SHA-256 校验值 | `95A48AC66C22EE139B2F12F671AD2DA20621C5A982527795ED53AC88023949C4` |
@@ -30,7 +31,7 @@
 下载完成后可通过 PowerShell 核对文件完整性：
 
 ```powershell
-Get-FileHash .\瞄准专家-桌面版-v1.0.5.zip -Algorithm SHA256
+Get-FileHash .\AimPro-Desktop-v1.0.5.zip -Algorithm SHA256
 ```
 
 ---
